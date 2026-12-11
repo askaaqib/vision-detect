@@ -4,6 +4,8 @@ Find objects in a photo with boxes and confidence scores. The photo stays on you
 
 **Live demo:** https://hafiz-aqib-akhtar.netlify.app/ai/vision-detect/
 
+![Cover](cover.png)
+
 ![Screenshot](screenshot.png)
 
 **Model:** Xenova/yolos-tiny (object detection)
